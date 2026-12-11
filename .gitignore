@@ -1,0 +1,25 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.pfx
+service-account*.json
+*-service-account*.json
+google-services.json
+
+# Dependencies and generated output
+node_modules/
+dist/
+build/
+coverage/
+.android/
+.ios/
+
+# Local/editor/OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
