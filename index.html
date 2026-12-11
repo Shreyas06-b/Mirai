@@ -47,6 +47,52 @@ main{min-width:0;padding:28px 38px 50px}.topbar{display:flex;align-items:center;
 @media(max-width:900px){.mood-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.after-scene{width:53%;opacity:.9}.account-grid{grid-template-columns:1fr}}
 @media(max-width:650px){.after-world{padding:20px 18px 0;min-height:650px}.after-hero-copy{margin-top:36px}.after-hero-copy h1{font-size:39px}.after-scene{width:100%;height:260px;bottom:78px;opacity:.85}.after-stats{margin-top:305px;gap:18px}.after-stats b{font-size:17px}.after-stats span{font-size:7px}.mood-grid{gap:9px}.mood-art{height:95px}.mood-copy{padding:11px}.mood-copy h3{font-size:12px}.mood-copy p{font-size:9px}.after-section-head{align-items:flex-start;flex-direction:column}.after-sticker{display:none}.account-hero{padding:18px;gap:12px}.account-avatar{width:55px;height:55px;border-radius:18px}.account-identity h1{font-size:20px}.account-id{display:none}.intro-art{height:210px}.intro-slide h1,.setup-shell h1{font-size:29px}.intro-shell,.setup-shell{min-height:90vh}.setup-kicker{margin-top:24px}}
 
+
+/* MIRAI Account Centre — personal command deck */
+.account-page{display:grid;gap:16px}
+.account-topline{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.account-status{display:inline-flex;align-items:center;gap:7px;padding:8px 11px;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-size:9px;font-weight:800;letter-spacing:1px;color:var(--muted)}
+.account-status i{width:7px;height:7px;border-radius:50%;background:#d79b43;box-shadow:0 0 12px #d79b4380}
+.account-hero{min-height:190px;padding:26px;background:radial-gradient(circle at 85% 12%,#9b7de655,transparent 30%),linear-gradient(118deg,#171326 0%,#30234f 52%,#6244a1 100%);border:1px solid #8d70c855;box-shadow:0 18px 50px #37235a20}
+.account-hero:after{content:"";position:absolute;width:210px;height:210px;border:1px solid #ffffff20;border-radius:50%;right:8%;top:16px;box-shadow:0 0 0 22px #ffffff08,0 0 0 46px #ffffff05}
+.account-avatar{width:78px;height:78px;border-radius:25px;font-size:31px;z-index:1}
+.account-identity h1{font-size:clamp(23px,4vw,32px);letter-spacing:-1px}
+.account-id{z-index:1;font-size:9px}
+.account-id b{font-size:15px;letter-spacing:2px}
+.account-hero-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:15px;position:relative;z-index:2}
+.account-hero-actions button{border:1px solid #ffffff35;background:#ffffff12;color:#fff;padding:9px 12px;border-radius:10px;font-size:9px;font-weight:800;letter-spacing:.7px}
+.account-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.account-metric{padding:15px;border:1px solid var(--line);border-radius:15px;background:var(--surface);min-width:0}
+.account-metric span{display:block;color:var(--muted);font-size:8px;letter-spacing:1.2px;font-weight:800}
+.account-metric b{display:block;font:800 22px Manrope;margin-top:8px}
+.account-metric small{display:block;color:var(--muted);font-size:9px;margin-top:3px}
+.account-layout{display:grid;grid-template-columns:1.1fr .9fr;gap:14px}
+.account-panel{min-width:0}
+.account-panel .card-head h2{font-size:16px}
+.account-detail{font-size:11px}
+.account-detail b{max-width:65%;overflow-wrap:anywhere}
+.account-chip{display:inline-flex;padding:5px 8px;border-radius:999px;background:var(--soft);color:var(--accent);font-size:8px;font-weight:900;letter-spacing:.7px}
+.account-setting{cursor:pointer}
+.account-setting:hover{padding-left:7px;background:var(--bg);border-radius:10px}
+.account-setting:disabled{opacity:.55;cursor:not-allowed}
+.account-setting .setting-arrow{font-size:16px;color:var(--accent)}
+.account-preference{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 0;border-bottom:1px solid var(--line)}
+.account-preference:last-child{border:0}
+.account-preference b{font-size:11px;display:block}
+.account-preference small{font-size:9px;color:var(--muted);display:block;margin-top:4px}
+.account-switch{width:38px;height:22px;border-radius:999px;border:0;background:#b8b2c4;padding:3px;display:flex;align-items:center}
+.account-switch:after{content:"";width:16px;height:16px;border-radius:50%;background:white;transition:.2s}
+.account-switch.on{background:var(--accent);justify-content:flex-end}
+.account-privacy{display:flex;gap:11px;padding:13px;border-radius:13px;background:var(--soft);font-size:10px;line-height:1.6;color:var(--muted)}
+.account-privacy b{color:var(--text)}
+.account-danger{border:1px solid #d85e5e44;background:#d85e5e0b;border-radius:15px;padding:16px}
+.account-danger h3{font:800 13px Manrope;margin:0 0 6px;color:#c65d67}
+.account-danger p{font-size:10px;line-height:1.6;color:var(--muted);margin:0 0 12px}
+.account-danger button{border:1px solid #d85e5e66;background:transparent;color:#c65d67;padding:9px 12px;border-radius:9px;font-size:9px;font-weight:900}
+.account-foot{padding:12px}
+@media(max-width:900px){.account-layout{grid-template-columns:1fr}.account-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.account-hero{padding:19px;min-height:165px}.account-hero:after{right:-55px}.account-metrics{gap:8px}.account-metric{padding:12px}.account-metric b{font-size:19px}.account-id{display:none}.account-hero-actions button{font-size:8px}}
+
 </style>
 </head>
 <body>
@@ -60,6 +106,7 @@ main{min-width:0;padding:28px 38px 50px}.topbar{display:flex;align-items:center;
     <button data-page="study"><span class="ico">◈</span><span class="nav-text">Study</span></button>
     <button data-page="notes"><span class="ico">▤</span><span class="nav-text">Notes</span></button>
     <button data-page="progress"><span class="ico">↗</span><span class="nav-text">Progress</span></button>
+    <button data-page="account"><span class="ico">◎</span><span class="nav-text">Account</span></button>
   </nav>
   <div class="side-bottom">
     <div class="nav-label">TOOLS</div>
@@ -168,7 +215,56 @@ function afterexams(){
  <section class="after-section after-plan-section"><div class="after-section-head"><div><span class="after-mini">YOUR PERSONAL SIDE QUEST LOG</span><h2>Things to do. Places to go.</h2><p>Save the little and big things you want to do after exams.</p></div><button class="after-cta compact" data-action="addafter">＋ ADD A PLAN</button></div><div class="after-plan-list">${state.afterTasks.length?state.afterTasks.map(t=>`<div class="after-plan ${t.done?'quest-done':''}"><button class="quest-check" data-task-check="${t.id}" aria-label="Mark complete">${t.done?'✓':'○'}</button><div class="quest-info"><b>${esc(t.title)}</b><small>${esc(t.category||'SIDE QUEST')} · ${t.done?'COMPLETED':'ON YOUR LIST'}</small></div><button class="quest-edit" data-task-edit="${t.id}" data-after="true">EDIT</button><button class="quest-edit" data-task-delete="${t.id}" data-after="true">×</button></div>`).join(''):'<div class="quest-empty"><span>✧</span><b>Your story after exams is still unwritten.</b><p>Add your first side quest and make it happen.</p></div>'}</div></section>
  <section class="after-quote"><span>“</span><p>Make memories, not just marks.</p><small>— A LITTLE MIRAI REMINDER</small></section>`
 }
-function account(){return `${header('Your identity','Your MIRAI space. Your details. Your journey.',`<button class="btn" data-action="editaccount">✎ Edit profile</button>`)}<section class="account-hero"><div class="account-glow"></div><div class="account-avatar">${esc((state.name||'S').slice(0,1).toUpperCase())}</div><div class="account-identity"><span>STUDENT PROFILE / PERSONAL ID</span><h1>${esc(state.name||'Student')}</h1><p>${esc(state.education||'Student')} ${state.institution?'· '+esc(state.institution):''}</p><small>✦ MEMBER OF MIRAI</small></div><div class="account-id">MIRAI<br><b>USER_001</b></div></section><div class="account-grid"><section class="card account-panel"><div class="card-head"><div><span class="dash-section-kicker">YOUR DETAILS</span><h2>Profile information</h2></div><span class="account-symbol">◈</span></div>${[['Full name',state.name],['Education',state.education],['Course / exam',state.course],['Institution',state.institution],['Goal',state.goal],['Email','Not connected in preview']].map(([k,v])=>`<div class="account-detail"><span>${k}</span><b>${esc(v||'Not added yet')}</b></div>`).join('')}</section><section class="card account-panel"><div class="card-head"><div><span class="dash-section-kicker">YOUR MIRAI</span><h2>Personal settings</h2></div><span class="account-symbol">⌘</span></div><button class="account-setting" id="accountTheme"><span>◐</span><div><b>Appearance</b><small>${state.theme==='dark'?'Dark mode':'Light mode'}</small></div><strong>CHANGE ↗</strong></button><button class="account-setting" data-page="progress"><span>↗</span><div><b>My progress</b><small>Your study activity and achievements</small></div><strong>OPEN ↗</strong></button><button class="account-setting" data-page="notes"><span>▤</span><div><b>My notes</b><small>Your saved thoughts and revision notes</small></div><strong>OPEN ↗</strong></button></section></div><div class="account-foot">MADE WITH ♥ BY SHREYAS <span>·</span> MIRAI / PLAN TODAY. SHAPE TOMORROW.</div>`}
+function account(){
+ const completedTasks=(state.tasks||[]).filter(t=>t.done).length;
+ const studyMinutes=(state.sessions||[]).reduce((n,s)=>n+(Number(s.minutes)||0),0);
+ const chapters=(state.subjects||[]).reduce((n,s)=>n+(s.chapters||[]).length,0);
+ const profileFields=[['Full name',state.name],['Education level',state.education],['Course / exam',state.course],['Institution',state.institution],['Current goal',state.goal],['Email address','Not connected yet']];
+ const initials=(state.name||'M').trim().split(/\s+/).slice(0,2).map(x=>x[0]).join('').toUpperCase();
+ return `${header('Account centre','Your identity. Your settings. Your MIRAI universe.',`<button class="btn" data-action="editaccount">✎ EDIT PROFILE</button>`)}
+ <div class="account-page">
+  <div class="account-topline"><span class="account-status"><i></i> PREVIEW MODE · GOOGLE SIGN-IN NOT CONNECTED</span><span class="account-chip">PERSONAL COMMAND DECK / 001</span></div>
+  <section class="account-hero">
+   <div class="account-glow"></div><div class="account-avatar">${esc(initials||'M')}</div>
+   <div class="account-identity"><span>YOUR DIGITAL IDENTITY</span><h1>${esc(state.name||'Your name goes here')}</h1><p>${esc(state.education||'Student')} ${state.course?'· '+esc(state.course):''}</p><small>✦ BUILT AROUND YOUR NEXT CHAPTER</small>
+    <div class="account-hero-actions"><button data-action="editaccount">✎ CUSTOMISE PROFILE</button><button id="accountTheme">◐ SWITCH ${state.theme==='dark'?'TO LIGHT':'TO DARK'} MODE</button></div>
+   </div>
+   <div class="account-id">MIRAI ID<br><b>LOCAL / 001</b><br><span>YOUR SPACE. YOUR PACE.</span></div>
+  </section>
+  <section class="account-metrics">
+   <div class="account-metric"><span>STUDY SESSIONS</span><b>${(state.sessions||[]).length}</b><small>Focus sessions logged</small></div>
+   <div class="account-metric"><span>FOCUS TIME</span><b>${studyMinutes>=60?`${(studyMinutes/60).toFixed(1)}h`:`${studyMinutes}m`}</b><small>Total recorded time</small></div>
+   <div class="account-metric"><span>TASKS COMPLETED</span><b>${completedTasks}</b><small>Personal wins</small></div>
+   <div class="account-metric"><span>CHAPTERS ADDED</span><b>${chapters}</b><small>Across your subjects</small></div>
+  </section>
+  <div class="account-layout">
+   <section class="card account-panel"><div class="card-head"><div><span class="dash-section-kicker">01 / THE HUMAN BEHIND THE PLAN</span><h2>Your profile</h2></div><span class="account-symbol">◈</span></div>
+    ${profileFields.map(([k,v])=>`<div class="account-detail"><span>${k}</span><b>${esc(v||'Not added yet')}</b></div>`).join('')}
+    <div style="padding-top:13px"><button class="btn" data-action="editaccount">EDIT YOUR DETAILS ↗</button></div>
+   </section>
+   <section class="card account-panel"><div class="card-head"><div><span class="dash-section-kicker">02 / MAKE IT FEEL LIKE YOU</span><h2>Personalisation</h2></div><span class="account-symbol">✧</span></div>
+    <button class="account-setting" id="accountTheme"><span>◐</span><div><b>Appearance</b><small>${state.theme==='dark'?'Dark mode is active':'Light mode is active'}</small></div><strong class="setting-arrow">↗</strong></button>
+    <button class="account-setting" data-page="progress"><span>↗</span><div><b>Your progress universe</b><small>Study streaks, sessions and milestones</small></div><strong class="setting-arrow">↗</strong></button>
+    <button class="account-setting" data-page="notes"><span>▤</span><div><b>Your personal notes</b><small>Ideas, reminders and revision notes</small></div><strong class="setting-arrow">↗</strong></button>
+    <button class="account-setting" data-page="calendar"><span>▦</span><div><b>Your schedule</b><small>Tasks, classes and important dates</small></div><strong class="setting-arrow">↗</strong></button>
+   </section>
+   <section class="card account-panel"><div class="card-head"><div><span class="dash-section-kicker">03 / YOUR STUDY DNA</span><h2>Your current chapter</h2></div><span class="account-symbol">⌁</span></div>
+    <div class="account-detail"><span>Subjects in your space</span><b>${(state.subjects||[]).length}</b></div>
+    <div class="account-detail"><span>Upcoming exams</span><b>${(state.exams||[]).filter(x=>!x.completed).length}</b></div>
+    <div class="account-detail"><span>Saved notes</span><b>${(state.notes||[]).length}</b></div>
+    <div class="account-detail"><span>Tasks on your list</span><b>${(state.tasks||[]).filter(t=>!t.done).length}</b></div>
+    <p style="font-size:10px;line-height:1.6;color:var(--muted);margin:12px 0 0">MIRAI grows with the goals you set, the sessions you complete and the little wins you collect.</p>
+   </section>
+   <section class="card account-panel"><div class="card-head"><div><span class="dash-section-kicker">04 / CONTROL ROOM</span><h2>Preferences & privacy</h2></div><span class="account-symbol">⌘</span></div>
+    <div class="account-preference"><div><b>Reduced motion</b><small>Animation preference (coming soon)</small></div><button class="account-switch" type="button" disabled aria-label="Reduced motion unavailable"></button></div>
+    <div class="account-preference"><div><b>Study reminders</b><small>Notifications will be configurable later</small></div><span class="account-chip">COMING SOON</span></div>
+    <div class="account-privacy"><span>◈</span><div><b>Your data, your control.</b><br>This prototype stores your study data in this browser only. It is not yet synced to Firebase or shared across devices. Avoid entering sensitive information until cloud security is configured.</div></div>
+   </section>
+  </div>
+  <section class="account-danger"><h3>Account access</h3><p>Google authentication has not been connected in this version, so there is no real signed-in account to sign out of yet. Once Firebase Authentication is integrated, this area will include a working sign-out option and account management.</p><button type="button" id="accountAuthInfo">GOOGLE SIGN-IN · SETUP PENDING</button></section>
+  <div class="account-foot">MADE FOR YOUR NEXT CHAPTER <span>✦</span> MIRAI / PLAN TODAY. SHAPE TOMORROW.</div>
+ </div>`;
+}
 
 function focus(){return `${header('Focus timer','A little protected time can make a big difference.')}<section class="card" style="max-width:560px;margin:auto"><div class="row"><h2>Choose your session</h2><select id="timerPreset" class="field" style="width:auto"><option value="25">25 min focus</option><option value="50">50 min focus</option><option value="custom">Custom</option></select></div><div id="customTime" class="hidden" style="margin-top:10px"><input class="field" id="customMinutes" type="number" min="1" max="180" value="30" placeholder="Minutes"></div><div class="timer"><div class="timer-ring"><div><div class="timer-time" id="timerDisplay">${timeText(timerSeconds)}</div><div class="tiny">FOCUS SESSION</div></div></div><div class="two"><select id="timerSubject" class="field"><option value="">Choose subject (optional)</option>${state.subjects.map(s=>`<option value="${s.id}">${esc(s.name)}</option>`).join('')}</select><input id="timerChapter" class="field" placeholder="Chapter (optional)"></div><div style="display:flex;justify-content:center;gap:8px;margin-top:16px"><button class="btn" id="timerStart">${timerRunning?'Pause':'Start focus'}</button><button class="btn secondary" id="timerReset">Reset</button></div></div></section>`}
 function timeText(s){return `${String(Math.floor(s/60)).padStart(2,'0')}:${String(s%60).padStart(2,'0')}`}
@@ -185,7 +281,7 @@ document.addEventListener('change',e=>{let el=e.target;if(el.id==='timetableUplo
 document.addEventListener('submit',e=>{if(e.target.id==='kitForm'){e.preventDefault();let v=new FormData(e.target).get('item');if(v){state.checklist.push({title:v,done:false});save();render()}}if(e.target.dataset.addChapter){e.preventDefault();let v=new FormData(e.target).get('title');if(v){state.subjects.find(s=>s.id===e.target.dataset.addChapter).chapters.push({id:uid(),title:v,status:'Not started'});save();render()}}});
 function celebrate(){let c=$('#confetti');c.innerHTML=Array.from({length:48},(_,i)=>`<span style="left:${Math.random()*100}%;animation-delay:${Math.random()*.6}s"></span>`).join('');c.classList.add('show');setTimeout(()=>c.classList.remove('show'),2400)}
 function stopTimer(){clearInterval(timerInterval);timerInterval=null;timerRunning=false}
-document.addEventListener('click',e=>{if(e.target.id==='themeBtn'){state.theme=state.theme==='dark'?'light':'dark';save();render()}if(e.target.id==='profileBtn'){page='account';render();return}if(e.target.id==='accountTheme'){state.theme=state.theme==='dark'?'light':'dark';save();render()}if(e.target.id==='profileBtnOld'){modal('Your profile',`<form id="profileForm"><label><span class="label">What should MIRAI call you?</span><input class="field" name="name" value="${esc(state.name)}" required></label></form>`);$('#modalSave').onclick=()=>{let f=$('#profileForm');if(!f.reportValidity())return;state.name=new FormData(f).get('name');save();closeModal();render()}}if(e.target.id==='timerStart'){if(timerRunning){stopTimer();e.target.textContent='Start focus'}else{if($('#timerPreset')?.value==='custom'){timerSeconds=Math.max(1,Math.min(180,Number($('#customMinutes')?.value)||30))*60;activeSessionMinutes=Math.ceil(timerSeconds/60)}else{activeSessionMinutes=Math.ceil(timerSeconds/60)}$('#timerDisplay').textContent=timeText(timerSeconds);timerRunning=true;e.target.textContent='Pause';timerInterval=setInterval(()=>{timerSeconds--;let d=$('#timerDisplay');if(d)d.textContent=timeText(timerSeconds);if(timerSeconds<=0){stopTimer();let subject=$('#timerSubject')?.value||'',chapter=$('#timerChapter')?.value||'';state.sessions.push({id:uid(),date:today(),minutes:activeSessionMinutes,subject,chapter});save();toast('Focus session complete — nice work!');render()}},1000)}}if(e.target.id==='timerReset'){stopTimer();let preset=$('#timerPreset')?.value||'25';timerSeconds=preset==='custom'?Math.max(1,Number($('#customMinutes')?.value)||30)*60:Number(preset)*60;render()}});
+document.addEventListener('click',e=>{if(e.target.id==='themeBtn'){state.theme=state.theme==='dark'?'light':'dark';save();render()}if(e.target.closest('#profileBtn')){page='account';render();return}if(e.target.closest('#accountTheme')){state.theme=state.theme==='dark'?'light':'dark';save();render()}if(e.target.id==='accountAuthInfo'){toast('Real Google sign-in and sign-out will be added with Firebase Authentication.')}if(e.target.id==='profileBtnOld'){modal('Your profile',`<form id="profileForm"><label><span class="label">What should MIRAI call you?</span><input class="field" name="name" value="${esc(state.name)}" required></label></form>`);$('#modalSave').onclick=()=>{let f=$('#profileForm');if(!f.reportValidity())return;state.name=new FormData(f).get('name');save();closeModal();render()}}if(e.target.id==='timerStart'){if(timerRunning){stopTimer();e.target.textContent='Start focus'}else{if($('#timerPreset')?.value==='custom'){timerSeconds=Math.max(1,Math.min(180,Number($('#customMinutes')?.value)||30))*60;activeSessionMinutes=Math.ceil(timerSeconds/60)}else{activeSessionMinutes=Math.ceil(timerSeconds/60)}$('#timerDisplay').textContent=timeText(timerSeconds);timerRunning=true;e.target.textContent='Pause';timerInterval=setInterval(()=>{timerSeconds--;let d=$('#timerDisplay');if(d)d.textContent=timeText(timerSeconds);if(timerSeconds<=0){stopTimer();let subject=$('#timerSubject')?.value||'',chapter=$('#timerChapter')?.value||'';state.sessions.push({id:uid(),date:today(),minutes:activeSessionMinutes,subject,chapter});save();toast('Focus session complete — nice work!');render()}},1000)}}if(e.target.id==='timerReset'){stopTimer();let preset=$('#timerPreset')?.value||'25';timerSeconds=preset==='custom'?Math.max(1,Number($('#customMinutes')?.value)||30)*60:Number(preset)*60;render()}});
 $('#modalBackdrop').addEventListener('click',e=>{if(e.target.id==='modalBackdrop')closeModal()});
 render();
 // Onboarding flow: intro slides → sign-in → profile → saved confirmation → dashboard.
